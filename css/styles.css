@@ -110,21 +110,51 @@ img{
     gap:14px;
     cursor:pointer;
 }
+.brand-logo{
+    height:48px;
+    width:auto;
+    display:block;
+}
 .brand:hover{
     text-decoration:none;
 }
-.brand-name{
-    font-weight:700;
-    font-size:1.32rem;
-    color:var(--midnight);
-    letter-spacing:-.3px;
-    line-height:1.05;
+.logo-mark {
+    width: 52px;
+    height: 52px;
+    flex: none;
+    border-radius: 14px;
+    background: linear-gradient(150deg, var(--midnight), var(--sky));
+    display: grid;
+    place-items: center;
+    box-shadow: 0 4px 14px var(--shadow);
 }
-.brand-tag{font-size:.72rem;
-    color:var(--dim);
-    letter-spacing:.3px;
-    font-weight:500;
-    text-transform:uppercase;
+
+.logo-mark svg {
+    width: 32px;
+    height: 32px;
+}
+
+.logo-mark img {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+}
+
+.brand-name {
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    font-size: 1.32rem;
+    color: var(--midnight);
+    letter-spacing: -0.3px;
+    line-height: 1.05;
+}
+
+.brand-tag {
+    font-size: 0.72rem;
+    color: var(--dim);
+    letter-spacing: 0.3px;
+    font-weight: 500;
+    text-transform: uppercase;
 }
 
 /* Primary nav */
