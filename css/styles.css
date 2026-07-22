@@ -390,6 +390,40 @@ section.band {
     gap: 6px;
 }
 
+/* Stat strip */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    background: var(--midnight);
+    border-radius: var(--radius);
+    overflow: hidden;
+    color: #fff;
+}
+.stats .stat {
+    padding: 30px;
+    text-align: center;
+    border-right: 1px solid rgba(255, 255, 255, 0.12);
+}
+.stats .stat:last-child {
+    border-right: none;
+}
+.stats .num {
+    font-family: 'Fraunces', serif;
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: #fff;
+    display: block;
+    line-height: 1;
+}
+.stats .lbl {
+    color: var(--sky-tint-2);
+    font-size: 0.9rem;
+    margin-top: 8px;
+    display: block;
+}
+
+
 
 /* Footer */
 .site-footer {
