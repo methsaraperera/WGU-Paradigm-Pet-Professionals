@@ -74,8 +74,22 @@ img{
     border:0;
 }
 
+/* Skip link */
+.skip{
+    position:absolute;
+    left:-999px;
+    top:0;
+    background:var(--midnight);
+    color:#fff;
+    padding:10px 16px;
+    z-index:100;
+    border-radius:0 0 8px 0;
+}
+.skip:focus{
+    left:0;
+}
 
-/* ---------- Header ---------- */
+/* Header */
 .site-header{
     position:sticky;top:0;z-index:50;
     background:var(--white);
@@ -149,4 +163,102 @@ img{
 }
 .nav-cta.active{
     background:var(--midnight);
+}
+
+/* Hero */
+.hero{
+    background:linear-gradient(160deg, var(--midnight) 0%, var(--midnight-085) 55%, var(--sky) 140%);
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+}
+.hero .wrap{
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    gap:48px;
+    align-items:center;
+    padding-top:64px;
+    padding-bottom:64px;
+    position:relative;z-index:1;
+}
+.hero h1{
+    color:#fff;
+}
+.hero p.lead {
+    font-size: 1.15rem;
+    color: var(--sky-tint-2);
+    max-width: 44ch;
+}
+
+.eyebrow {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--sky);
+    background: rgba(255, 255, 255, 0.08);
+    padding: 6px 14px;
+    border-radius: 100px;
+    margin-bottom: 18px;
+}
+
+.hero-art{
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 20px 50px rgba(0,0,0,.25);
+    border:1px solid rgba(255,255,255,.16);
+}
+
+.hero-art img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+    aspect-ratio:4 / 3;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 13px 26px;
+    border-radius: 11px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: transform 0.12s, background 0.15s, box-shadow 0.15s;
+    font-family: inherit;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background: var(--sky);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: #7aa9d6;
+    text-decoration: none;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.btn-ghost {
+    background: transparent;
+    color: #fff;
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+.btn-ghost:hover {
+    background: rgba(255, 255, 255, 0.12);
+    text-decoration: none;
+}
+
+.btn-row {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 8px;
 }
