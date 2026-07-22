@@ -42,13 +42,14 @@ h2{
     font-size:clamp(1.6rem,2.6vw,2.2rem);
 }
 h3{
-    font-size:1.25rem;color:var(--midnight);
+    font-size:1.25rem;
+    color:var(--midnight);
 }
 p{
     margin:0 0 1rem;
 }
 a{
-    color:var(--midnight)
+    color:var(--midnight);
     text-decoration:none;
 }
 a:hover{
