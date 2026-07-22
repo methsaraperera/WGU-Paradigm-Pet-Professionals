@@ -767,3 +767,45 @@ section.band {
     border-top: none;
     padding-top: 0;
 }
+
+/* Responsive */
+@media (max-width: 900px) {
+    .hero .wrap,
+    .article,
+    .form-wrap,
+    .grid-3,
+    .grid-2,
+    .footer-grid,
+    .sign-list {
+        grid-template-columns: 1fr;
+    }
+
+    .primary-nav {
+        display: none;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .stats .stat {
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .stagebar {
+        flex-wrap: wrap;
+    }
+
+    .stagebar .stage {
+        flex: 1 1 45%;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        position: static;
+    }
+}
