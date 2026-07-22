@@ -330,3 +330,62 @@ section.band {
     font-size: 0.96rem;
     margin: 0;
 }
+
+/* Pet chooser cards on home */
+.pet-card {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    padding: 0;
+    border: 1px solid var(--hairline);
+    border-radius: var(--radius);
+    background: var(--white);
+    transition: transform 0.15s, box-shadow 0.15s;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.pet-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px var(--shadow);
+    text-decoration: none;
+}
+
+.pet-card .top {
+    height: 120px;
+    display: grid;
+    place-items: center;
+    font-size: 3rem;
+    background: linear-gradient(150deg, var(--sky-tint), var(--sky-tint-2));
+    overflow: hidden;
+}
+
+.pet-card .top img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.pet-card .body {
+    padding: 20px;
+}
+
+.pet-card h3 {
+    margin-bottom: 4px;
+}
+
+.pet-card p {
+    color: var(--dim);
+    font-size: 0.92rem;
+    margin: 0 0 12px;
+}
+
+.pet-card .go {
+    color: var(--midnight);
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
